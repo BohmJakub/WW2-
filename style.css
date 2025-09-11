@@ -1,0 +1,45 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.topDiv{
+  width: 100%; /* Width of one image */
+  height: 300px;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  color: black;
+}
+.carousel {
+    width: 100%; /* Width of one image */
+    height: 300px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+  }
+  
+  .carousel-track {
+    display: flex;
+    animation: scroll-left 25s linear infinite;
+  }
+
+  .carousel-slide {
+    display: flex;
+  }
+  
+  .carousel-slide img {
+    width: 500px;
+    height: 300px;
+    object-fit: cover;
+    display: flex;
+  }
+  
+  @keyframes scroll-left {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-1500px); /* Width of one set of images (3 * 500px) */
+    }
+  }
