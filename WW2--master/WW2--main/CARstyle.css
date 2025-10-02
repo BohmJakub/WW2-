@@ -1,0 +1,76 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+  background-color: black;
+  overflow-x: hidden;
+}
+.topDiv{
+  width: 100%; /* Width of one image */
+  height: 480px;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  color: black;
+
+
+}
+.carousel {
+    width: 100%; /* Width of one image */
+    height: 480px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    border-radius: 0% 0% 40px 40px;
+    z-index: 1;
+  }
+  
+.carshadow{
+      width: 100%; /* Width of one image */
+    height: 480px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    border-radius: 0% 0% 40px 40px;
+    z-index: 4;
+    
+}
+
+  .carousel-track {
+    display: flex;
+    animation: scroll-left 25s linear infinite;
+  }
+
+  .carousel-slide {
+    display: flex;
+    position: relative;
+  }
+
+  .carousel-slide::before{
+    content: "";
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.349);
+    position: absolute;
+  }
+  
+  .carousel-slide img {
+    width: 800px;
+    height: 480px;
+    object-fit: cover;
+    display: flex;
+
+  }
+  
+  @keyframes scroll-left {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-1500px); /* Width of one set of images (3 * 500px) */
+    }
+  }
