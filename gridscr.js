@@ -115,5 +115,35 @@ function organizeDivs(category) {
   });
 }
 
+window.addEventListener("load", () => {
+  const intro = document.getElementById("intro");
+  const main = document.getElementById("main-content");
+  const video1 = document.getElementById("video1");
+  const video2 = document.getElementById("video2");
+  const introText = document.getElementById("intro-text");
 
+  // Start with first video
+  video1.classList.add("active");
+
+  // When video1 ends, start video2
+  video1.addEventListener("ended", () => {
+    video1.classList.remove("active");
+    video2.classList.add("active");
+    video2.play();
+  });
+
+  // When video2 ends, show text, then fade out
+  video2.addEventListener("ended", () => {
+    video2.classList.remove("active");
+    introText.classList.add("show");
+
+    // Wait a few seconds before fade out
+    setTimeout(() => {
+      intro.classList.add("fade-out");
+      setTimeout(() => {
+        main.classList.add("show");
+      }, 2000); // match fade transition
+    }, 2000); // text display duration (2 seconds)
+  });
+});
 
