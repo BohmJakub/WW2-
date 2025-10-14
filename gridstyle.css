@@ -78,7 +78,7 @@ box-shadow: 1px 2px 81px 11px rgba(0,0,0,0.75);
 
 
 .secimg{
- background-color: #000000;
+ background-color: #000000a4;
  width: 100%;
  height: 170px;
     border-top-right-radius: 30px;
@@ -87,7 +87,7 @@ border-top-left-radius: 30px;
 .secimg img{
      width: 100%;
   height: 170px;
-
+  opacity: 0.5;
   overflow: hidden; /* Important! */
   position: relative;
 }
@@ -233,12 +233,16 @@ border-bottom-left-radius: 30px;
 @media(max-width:800px){
   .three-columns{
     grid-template-columns: repeat(1, 1fr);
+    padding-left:10px ;
+    padding-right: 10px;
   }
 }
 
 @media(max-width:800px){
   .two-columns{
     grid-template-columns: repeat(1, 1fr);
+    padding-left:10px ;
+    padding-right: 10px;
   }
 }
 
