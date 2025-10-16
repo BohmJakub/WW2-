@@ -1,0 +1,77 @@
+    .item {
+      background-color: #2e2e2e;
+      color: white;
+     
+      text-align: center;
+      font-size: 1.2em;
+      border-radius: 30px;
+      border: white solid 1px;
+      transition: all 0.3s ease;
+      height: 300px;
+      margin: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+    }
+
+.secimg{
+ background-color: #0056b3;
+ width: 100%;
+ height: 170px;
+    border-top-right-radius: 30px;
+border-top-left-radius: 30px;
+}
+.secimg img{
+     width: 100%;
+  height: 170px;
+  border-radius: 20px;
+  overflow: hidden; /* Important! */
+  position: relative;
+}
+.sectitle{
+    background-color: aquamarine;
+    width: 100%;
+ height: 80px;
+}
+.secbon{
+    width: 100%;
+ height: 50px;
+    background-color: darkred;
+    border-bottom-right-radius: 30px;
+border-bottom-left-radius: 30px;
+ display: flex;
+ align-items: center;
+ justify-content: flex-end;
+ flex-direction: row;
+
+}
+
+
+
+
+
+
+
+
+
+        .popupDiv {
+      display: none; /* Hidden by default */
+      padding: 20px;
+      background-color: #000000;
+      border: 1px solid #ccc;
+      width: 300px;
+      margin-top: 10px;
+    }
+
+    #toggleBtn {
+      padding: 10px 15px;
+      background-color: #007bff;
+      color: rgb(0, 0, 0);
+      border: none;
+      cursor: pointer;
+    }
+
+    #toggleBtn:hover {
+      background-color: #0056b3;
+    }

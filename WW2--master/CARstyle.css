@@ -1,0 +1,171 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#intro {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  opacity: 1;
+  transition: opacity 1s ease;
+}
+
+#intro.fade-out {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Both videos fill the screen */
+#intro video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: none;
+}
+
+#intro video.active {
+  display: block;
+}
+
+/* Text after second video */
+#intro-text {
+  position: absolute;
+  color: white;
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 1s ease;
+  letter-spacing: 2px;
+  flex-direction: column;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* When text appears */
+#intro-text.show {
+  opacity: 1;
+}
+
+
+body{
+  background-color: black;
+  overflow-x: hidden;
+background-image: url(backG3.png);
+background-position: center;
+display: flex;
+flex-direction: column;
+}
+
+.top{
+  width: 100vw;
+  z-index: 1000;
+  display: flex;
+  align-items:center ;
+  justify-content: center;
+  flex-direction: column;
+  position: fixed;
+
+  font-family: "Black Ops One", system-ui;
+  color: aliceblue;
+}
+
+.topsec{
+  background: linear-gradient(to bottom, rgb(56, 56, 56), rgb(54, 54, 54));
+   display: flex;
+  align-items:center ;
+  justify-content: center;
+  flex-direction: column;
+  width: 33vw;
+
+      border-bottom-right-radius: 30px;
+border-bottom-left-radius: 30px;
+box-shadow: 1px 10px 104px 40px rgba(0,0,0,0.75);
+-webkit-box-shadow: 1px 10px 104px 40px rgba(0,0,0,0.75);
+-moz-box-shadow: 1px 10px 104px 40px rgba(0,0,0,0.75);
+}
+.topDiv{
+  width: 100%; /* Width of one image */
+  height: 700px;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  color: black;
+
+
+}
+.carousel {
+    width: 100%; /* Width of one image */
+    height: 700px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+   
+    z-index: 1;
+  }
+  
+.carshadow{
+      width: 100%; /* Width of one image */
+    height: 700px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+   
+    z-index: 4;
+    
+}
+
+  .carousel-track {
+    display: flex;
+    animation: scroll-left 25s linear infinite;
+  }
+
+  .carousel-slide {
+    display: flex;
+    position: relative;
+  }
+
+  .carousel-slide::before{
+    content: "";
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.349);
+    position: absolute;
+  }
+  
+  .carousel-slide img {
+    width: 800px;
+    height: 700px;
+    object-fit: cover;
+    display: flex;
+
+  }
+  
+  @keyframes scroll-left {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-1500px); /* Width of one set of images (3 * 500px) */
+    }
+  }
+
+
+@media(max-width:800px){
+  .carousel{
+    width: 200%;
+  }
+}

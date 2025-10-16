@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CARstyle.css">
+    <link rel="stylesheet" href="menustyle.css">
+    <link rel="stylesheet" href="gridstyle.css">
+    
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap" rel="stylesheet">
+
+
+
+
+</head>
+
+<body>
+  <div id="intro">
+    <video id="video1" src="countdown.mp4" autoplay muted playsinline></video>
+  
+    <div id="intro-text">2. Světová Válka <p>3. IT</p>
+       </div>
+  </div>
+
+  
+
+
+
+    <div class="topDiv">
+         
+    
+     <div class="carousel">
+        <div class="carousel-track">
+          <div class="carshadow"></div>
+          <div class="carousel-slide">
+            <img src="ssr.jpg" alt="1">
+            <img src="usa.jpg" alt="2">
+            <img src="germ.jpg" alt="3">
+            <img src="plane.jpg" alt="4">
+            <img src="tank.jpg" alt="5">
+            <img src="ssr.jpg" alt="1">
+            <img src="usa.jpg" alt="2">
+            <img src="germ.jpg" alt="3">
+            <img src="plane.jpg" alt="4">
+            <img src="tank.jpg" alt="5">
+          </div>
+          
+      
+        </div>
+       </div>
+      </div>
+  <div class="menupos">
+    <div class="menudiv">
+       <button class="btn" onclick="organizeDivs('all')"><p>Vše</p> </button>
+    <button class="btn" onclick="organizeDivs('op')"><p>Válečné Operace</p></button>
+    <button class="btn" onclick="organizeDivs('lid')"><p>Důležití lidé</p> </button>
+       <button class="btn" onclick="organizeDivs('hey')">Atentát na Heydricha </button>
+<button class="btn" onclick="organizeDivs('holo')">Holokaust </button>
+<button class="btn" onclick="organizeDivs('dal')">Další </button>
+
+    </div>
+
+        <div class="menudiv2">
+       <button class="btn2" id="btn3"> <img src="Untitled (3).svg" alt="" srcset=""></button>
+    <button class="btn2" id="btn2"><img src="Untitled (2).svg" alt="" srcset=""></button>
+    </div>
+
+
+  </div>
+
+
+
+
+  <div id="gridContainer" class="container three-columns">
+    <div class="item op" >
+      <div class="secimg">
+        <div class="slideshow" id="slideshow1">
+          <img  src="atom.jpg" style="display: block;">
+          <img src="his.jpg" style="display: none;">
+          <img src="nag.jpg" style="display: none;">
+        </div>
+        
+
+        
+      
+      </div>
+      <div class="sectitle"><h1>Hirošima a Nagasaki</h1> 
+      </div>
+
+      <div class="secbon"> <h2>Josef Sika</h2>
+
+        <div class="box">
+          <button class="toggle-btn" data-target="popup1"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+         
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup2"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+         
+        </div>
+             
+      </div>
+
+    </div>
+ <div class="popup" id="popup1">Share</div>
+ <div class="popup" id="popup2"><p>6. a 9. srpna 1945 byly na japonská města Hirošima a Nagasaki svrženy atomové bomby. Výbuchy způsobily smrt desítek tisíc lidí a rozsáhlé zničení. Tyto útoky vedly k rychlé kapitulaci Japonska a ukončení druhé světové války. Památky v obou městech dnes připomínají utrpení a výzvu k míru.</p></div>
+    <div class="item op">       
+      <div class="secimg">
+        <div class="slideshow" id="slideshow1">
+          <img  src="bar.jpg" style="display: block;">
+          <img src="bar2.jpg" style="display: none;">
+          <img src="bar3.jpg" style="display: none;">
+        </div>
+      </div>
+      <div class="sectitle"><h1>Operace Barbarossa</h1> </div>
+      <div class="secbon">
+        <h2>Filip Podhradský</h2>
+                <div class="box">
+          <button class="toggle-btn" data-target="popup3"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+         
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup4"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+         
+        </div>
+      </div>
+    </div>
+
+ <div class="popup" id="popup3">Share</div>
+ <div class="popup" id="popup4"><p>Operace Barbarossa byla německá invaze do Sovětského svazu, která začala 22. června 1941. Byla to největší vojenská operace druhé světové války a znamenala začátek tvrdých bojů na východní frontě. Invaze zpočátku postupovala rychle, ale dlouhodobý odpor Sovětů a tvrdé zimní podmínky Němce nakonec zastavily.</p></div>
+    <div class="item op hey">     
+        <div class="secimg"> 
+                  <div class="slideshow" id="slideshow1">
+          <img  src="ant.jpg" style="display: block;">
+          <img src="ant2.jpg" style="display: none;">
+          
+         </div>
+        </div>
+      <div class="sectitle"><h1>Operace Anthropoid</h1> </div>
+      <div class="secbon">
+        <h2>Filip Procházka</h2>
+        <div class="box">
+          <button class="toggle-btn" data-target="popup5"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+        
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup6"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+        
+        </div>
+      </div>
+    </div>
+
+
+
+
+  <div class="popup" id="popup5">Share</div>
+  <div class="popup" id="popup6"><p>Operace Anthropoid byla tajná akce československých parašutistů během druhé světové války. 27. května 1942 v Praze zaútočili Jozef Gabčík a Jan Kubiš na Reinharda Heydricha, jednoho z hlavních představitelů nacistického režimu. Heydrich na následky zranění zemřel o několik dní později. Tento atentát vedl k tvrdým německým represím, včetně vyhlazení vesnice Lidice. Operace Anthropoid je dodnes symbolem odvahy a odporu proti okupaci.</p></div>
+
+    <div class="item op">      <div class="secimg">
+              <div class="slideshow" id="slideshow1">
+          <img  src="nor3.jpeg" style="display: block;">
+          <img src="nor2.jpg" style="display: none;">
+          <img src="nor.jpg" style="display: none;">
+        </div> </div>
+      <div class="sectitle"><h1>Vylodění v Normandii</h1> </div>
+      <div class="secbon"><h2>Filip Strasser</h2>
+              <div class="box">
+          <button class="toggle-btn" data-target="popup7"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+          
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup8"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+         
+        </div>
+      </div>
+    </div>
+
+
+<div class="popup" id="popup7">Share</div>
+ <div class="popup" id="popup8"><p>6. června 1944 proběhlo vylodění v Normandii, jedna z největších spojeneckých operací během druhé světové války. Spojenci zaútočili na pobřeží Francie, aby otevřeli druhou frontu proti nacistickému Německu. Vylodění znamenalo začátek osvobozování západní Evropy a vedlo k postupnému porážce nacistů. Operace D-Day je dodnes považována za klíčový moment ve vítězství spojenců nad nacismem.</p></div>
+
+
+
+    <div class="item lid">      <div class="secimg">
+              <div class="slideshow" id="slideshow1">
+
+          <img src="nic2.jpg" style="display: block;">
+          <img src="nic.jpg" style="display: none;">
+        </div> </div>
+      <div class="sectitle"><h1>Nicholas Winton</h1> </div>
+      <div class="secbon"><h2>Jan Kupeček</h2>
+                <div class="box">
+          <button class="toggle-btn" data-target="popup9"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+       
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup10"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+         
+        </div>
+      </div>
+    </div>
+
+
+   <div class="popup" id="popup9">Share</div>
+ <div class="popup" id="popup10"><p>Nicholas Winton byl britský humanitární pracovník, který v roce 1939 zachránil přes 600 židovských dětí z okupovaného Československa. Organizoval jejich bezpečný přesun do Velké Británie před vypuknutím druhé světové války. Jeho čin zůstal dlouho neznámý, než byl objeven v 80. letech. Winton je dnes oslavován jako hrdina a symbol odvahy a lidskosti v těžkých dobách.</p></div>
+
+
+
+
+    <div class="item holo">      <div class="secimg">
+              <div class="slideshow" id="slideshow1">
+          <img  src="osv.jpeg" style="display: block;">
+          <img src="osv.jpg" style="display: none;">
+          
+        </div> </div>
+      <div class="sectitle"><h1>Osvětim</h1> </div>
+      <div class="secbon">
+        <h2>Svatopluk Krejsa</h2>
+                <div class="box">
+          <button class="toggle-btn" data-target="popup11"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+    
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup12"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+ 
+        </div>
+
+      </div>
+    </div> 
+         <div class="popup" id="popup11">Share</div>
+         <div class="popup" id="popup12"><p>Osvětim byla největší nacistická vyhlazovací a pracovní tábor během druhé světové války. Nacházela se v Polsku a sloužila k systematické likvidaci milionů Židů, Romů a dalších obětí holocaustu. Tábor je symbolem hrůz a zvěrstev nacistického režimu. Po osvobození v roce 1945 se stal místem paměti a připomínkou lidského utrpení a nutnosti nikdy nezapomenout.</p></div>
+
+
+
+
+
+
+        <div class="item lid">      <div class="secimg">
+                  <div class="slideshow" id="slideshow1">
+          <img  src="emil.jpg" style="display: block;">
+          
+        </div> </div>
+      <div class="sectitle"><h1>Emil Hácha</h1> </div>
+      <div class="secbon"><h2>Vojtěch Pytlík</h2>
+                        <div class="box">
+          <button class="toggle-btn" data-target="popup13"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+        
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup14"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+       
+        </div>
+      </div>
+    </div>
+  <div class="popup" id="popup13">Share</div>
+   <div class="popup" id="popup14"><p>Emil Hácha byl československý právník a politik, který během druhé světové války působil jako prezident Protektorátu Čechy a Morava. Jeho vláda byla poznamenána složitou situací a tlakem nacistického Německa. Hácha se snažil zachovat co nejvíce autonomie, ale jeho role je často kritizována za spolupráci s okupanty. Zemřel v roce 1945, krátce po skončení války.</p></div>
+
+
+
+    <div class="item holo">      <div class="secimg">
+              <div class="slideshow" id="slideshow1">
+          <img  src="ter.jpg" style="display: block;">
+    
+        </div> </div>
+      <div class="sectitle"><h1>Život dětí v Terezíně<h1> </div>
+      <div class="secbon">
+        <h2>Aneta Langová</h2>
+                        <div class="box">
+          <button class="toggle-btn" data-target="popup15"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+        
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup16"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+         
+        </div>
+      </div>
+    </div>
+  <div class="popup" id="popup15">Share</div>
+ <div class="popup" id="popup16"><p>Terezín byl během druhé světové války místem, kde žily tisíce židovských dětí, vystavených neuvěřitelným utrpením. Přesto se děti snažily uchovat si kousek normálnosti, vytvářely divadla, malovaly a psaly, což bylo jejich způsobem, jak se vyrovnat s hrůzami ghetta. Mnohé z těchto dětí byly později deportovány do vyhlazovacích táborů, ale jejich umělecká díla a příběhy dnes slouží jako svědectví o jejich odolnosti a touze po svobodě, která navzdory tragédii přetrvala.
+</p></div>
+
+
+
+
+    <div class="item lid">      <div class="secimg">
+              <div class="slideshow" id="slideshow1">
+          <img  src="mus.jpg" style="display: block;">
+          <img src="mus.webp" style="display: none;">
+          <img src="mus2.webp" style="display: none;">
+        </div> </div>
+      <div class="sectitle"><h1>Benito Mussolini</h1> </div>
+      <div class="secbon">
+        <h2>Matyáš Konvalinka</h2>
+                        <div class="box">
+          <button class="toggle-btn" data-target="popup17"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+        
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup18"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+          
+        </div>
+      </div>
+    </div>
+
+  <div class="popup" id="popup17">Share</div>
+<div class="popup" id="popup18"><p>Benito Mussolini byl italský politik a diktátor, zakladatel fašismu, který vládl Itálii od roku 1922 až do svého pádu v roce 1943. Mussolini se stal premiérem po „pochodu na Řím“ a postupně přetvořil Itálii na totalitní stát, kde potlačoval opozici, kontroloval média a používal brutalitu k upevnění moci. Během druhé světové války vstoupil do aliance s nacistickým Německem, což vedlo k vojenským neúspěchům. Po porážkách byl svržen a nakonec popraven. Jeho vláda zanechala hlubokou stopu v italské historii a fašismus měl vážné důsledky pro Evropu.
+</p></div>
+
+
+
+    <div class="item hey">      <div class="secimg">
+              <div class="slideshow" id="slideshow1">
+          <img  src="hey.jpg" style="display: block;">
+          <img src="hey2.jpg" style="display: none;">
+          
+        </div> </div>
+      <div class="sectitle"><h1>Heydrichiáda</h1> </div>
+      <div class="secbon">
+        <h2>Josef Šindelář</h2>
+                        <div class="box">
+          <button class="toggle-btn" data-target="popup19"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+         
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup20"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+         
+        </div>
+      </div>
+    </div>
+
+
+ <div class="popup" id="popup19">Share</div>
+ <div class="popup" id="popup20"><p>Heydrichiáda byla období represí v okupovaném Československu po atentátu na Reinharda Heydricha, nacistického protektora Čech a Moravy, 28. prosince 1941. Německá odvetná akce vedla k masivnímu teroru proti českému obyvatelstvu. Nejhoršími činy byly popravy, masová zatýkání a vypálení vesnic, jako Lidice a Ležáky. Tisíce lidí byly deportovány do koncentračních táborů, a stovky byly zavražděny. Tento krvavý odvetný zásah měl za cíl zastrašit český odboj a potlačit jakýkoli odpor vůči nacistické okupaci.
+</p></div>
+
+    <div class="item holo">      <div class="secimg">
+              <div class="slideshow" id="slideshow1">
+          <img  src="rav.jpg" style="display: block;">
+          <img src="rav2.jpg" style="display: none;">
+          
+        </div> </div>
+      <div class="sectitle"><h1>Ravensbrück</h1> </div>
+      <div class="secbon">
+        <h2>Šimon Pelnář</h2>
+                        <div class="box">
+          <button class="toggle-btn" data-target="popup21"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+        
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup22"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+         
+        </div>
+      </div>
+    </div>
+
+
+  <div class="popup" id="popup21">Share</div>
+ <div class="popup" id="popup22"><p>Ravensbrück byl nacistický koncentrační tábor pro ženy, založený v roce 1939 v severním Německu. Bylo zde vězněno přes 130 000 žen z více než 40 zemí. Vězeňkyně trpěly hladem, nemocemi, nucenými pracemi a lékařskými experimenty. Mnoho z nich zde zahynulo. Tábor byl osvobozen v roce 1945 a dnes je symbolem utrpení žen za druhé světové války.
+</p></div>
+
+
+
+    <div class="item lid">      <div class="secimg">
+              <div class="slideshow" id="slideshow1">
+          <img  src="win.webp" style="display: block;">
+          <img src="win2.jpg" style="display: none;">
+         
+        </div> </div>
+      <div class="sectitle"><h1>Winston Churchill</h1> </div>
+      <div class="secbon">
+        <h2>Daniel Volfík</h2>
+                        <div class="box">
+          <button class="toggle-btn" data-target="popup23"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+         
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup24"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+        
+        </div>
+      </div>
+    </div>
+
+
+
+ <div class="popup" id="popup23">Share</div>
+  <div class="popup" id="popup24"><p>Winston Churchill byl britský státník, vojenský vůdce a spisovatel, který se proslavil především během druhé světové války. Narodil se v roce 1874 a prošel dlouhou politickou kariérou, během níž zastával různé vládní posty, včetně premiéra Velké Británie. Jeho nejslavnější období přišlo v roce 1940, kdy se stal premiérem a vedl zemi v jejím nejkritičtějším okamžiku, kdy Německo stálo na prahu vítězství v Evropě. Churchill byl známý svou neochvějnou odhodlaností, silnými proslovy a schopností mobilizovat národ proti nacistické hrozbě. Po válce zůstal významnou politickou osobností a v roce 1953 získal Nobelovu cenu za literaturu. I po odchodu z politiky zůstal velkou postavou světové historie.
+</p></div>
+
+
+
+
+
+
+        <div class="item lid">      <div class="secimg"> 
+                  <div class="slideshow" id="slideshow1">
+          <img  src="ire.jpg" style="display: block;">
+         
+          
+        </div>
+        </div>
+      <div class="sectitle"><h1>Irena Sendlerová</h1> </div>
+      <div class="secbon">
+        <h2>Tadeáš Válek</h2>
+                        <div class="box">
+          <button class="toggle-btn" data-target="popup25"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+         
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup26"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+        
+        </div>
+      </div>
+    </div>
+
+
+ <div class="popup" id="popup25">Share</div>
+  <div class="popup" id="popup26"><p>Irena Sendlerová byla polská sociální pracovnice, která během druhé světové války zachránila více než 2 500 židovských dětí z varšavského ghetta. Pracovala v rámci podzemní organizace „Zegota“, která pomáhala židům, a riskovala život, když děti tajně převáděla z ghetta a umísťovala je do bezpečných rodin nebo klášterů. Sendlerová byla zatčena a mučena nacisty, ale nikdy neprozradila žádné informace o zachráněných dětech. Po válce se stala symbolem lidské odvahy a pomoci, ačkoli její příběh byl po dlouhou dobu neznámý. Dnes je uznávána jako hrdinka holocaustu.
+</p></div>
+
+    <div class="item lid">      <div class="secimg"> 
+              <div class="slideshow" id="slideshow1">
+          <img  src="hir.webp" style="display: block;">
+          <img src="hir2.avif" style="display: none;">
+          
+        </div>
+    </div>
+      <div class="sectitle"><h1>Hirohito</h1> </div>
+      <div class="secbon">
+        <h2>František Kellner</h2>
+                        <div class="box">
+          <button class="toggle-btn" data-target="popup27"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+         
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup28"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+        
+        </div>
+      </div>
+    </div>
+
+
+ <div class="popup" id="popup27">Share</div>
+  <div class="popup" id="popup28"><p>Hirohito byl japonský císař, který vládl v letech 1926–1989 a jehož panování zahrnovalo i druhou světovou válku. Během války měl symbolickou roli, přičemž skutečnou moc držela vojenská vláda. Po porážce Japonska v roce 1945 se Hirohito stal prvním císařem, který se veřejně vzdal své božské podstaty, což bylo součástí americké okupační politiky. Po válce se zaměřil na obnovu Japonska a jeho transformaci na moderní, mírový stát. Hirohito vládl až do své smrti v roce 1989 a je považován za klíčovou postavu v japonské historii 20. století.
+</p></div>
+
+
+
+
+    <div class="item lid hey">      <div class="secimg">
+              <div class="slideshow" id="slideshow1">
+          <img  src="ant2.jpg" style="display: block;">
+          
+        </div> </div>
+      <div class="sectitle"><h1>Josef Gabčík a Jan Kubiš</h1> </div>
+      <div class="secbon">
+        <h2>Jan Hrbek</h2>
+                        <div class="box">
+          <button class="toggle-btn" data-target="popup29"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+        
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup30"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+ 
+        </div>
+      </div>
+    </div>
+
+  <div class="popup" id="popup29">Share</div>
+         <div class="popup" id="popup30"><p>Josef Gabčík a Jan Kubiš byli českoslovenští parašutisté, kteří se stali hrdiny díky atentátu na Reinharda Heydricha, nacistického protektora Čech a Moravy. V roce 1942, v rámci operace Anthropoid, se pokusili zabít Heydricha v Praze. Kubiš hodil granát na Heydrichovu limuzínu, což vedlo k jeho smrtelnému zranění. Gabčík, který se podílel na samotném atentátu, byl těžce zraněn, ale přežil. Po atentátu se oba ukrývali, až byli nakonec zrazeni a zahynuli při obraně v kostele svatých Cyrila a Metoděje. Jejich čin měl zásadní dopad na odboj proti nacismu a stal se symbolem české statečnosti a odporu.
+</p></div>
+
+
+    <div class="item op" class="card t">      <div class="secimg">
+              <div class="slideshow" id="slideshow1">
+          <img  src="afr.jpg" style="display: block;">
+          <img src="afr2.jpg" style="display: none;">
+          <img src="afr3.jpg" style="display: none;">
+        </div> </div>
+      <div class="sectitle"><h1>Operace v Severní Africe</h1> </div>
+      <div class="secbon">
+        <h2>Tomáš Hepner</h2>
+                        <div class="box">
+          <button class="toggle-btn" data-target="popup31"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+        
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup32"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+      
+        </div>
+      </div>
+    </div>
+
+  <div class="popup" id="popup31">Share</div>
+
+    <div class="popup" id="popup32"><p>Operace v Severní Africe, probíhající v letech 1940–1943, byla klíčovou součástí druhé světové války, kde se spojenecké síly střetly s osovými jednotkami v oblasti. Po těžkých bitvách, jako byla bitva u El Alameinu, spojenci pod velením Montgomeryho a Eisenhowera porazili německé a italské síly vedené Rommelem. V roce 1943 došlo k rozhodujícímu vítězství, které umožnilo spojencům otevřít novou frontu v Itálii a přispělo k porážce osy v Africe.
+</p></div>
+
+
+
+
+    <div class="item dal">      <div class="secimg">
+              <div class="slideshow" id="slideshow1">
+          <img  src="lid.jpeg" style="display: block;">
+          <img src="lid2.jpg" style="display: none;">
+
+        </div> </div>
+      <div class="sectitle"><h1>Lidice</h1> </div>
+      <div class="secbon">
+        <h2>Krystýna Pechová</h2>
+                        <div class="box">
+          <button class="toggle-btn" data-target="popup33"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+        
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup34"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+    
+        </div>
+      </div>
+    </div>
+  
+  <div class="popup" id="popup33">Share</div>
+      <div class="popup" id="popup34"><p>Lidice byla česká vesnice, která se stala symbolem nacistické brutality během druhé světové války. Po atentátu na Reinharda Heydricha v roce 1942 nacisté pomstili tento čin masovou odvetou, kdy 10. června 1942 byla vesnice vypálena a 340 jejích obyvatel (mužů, žen a dětí) zavražděno nebo deportováno. Muži byli popraveni, ženy a děti poslány do koncentračních táborů. Lidice byla srovnána se zemí a zůstala symbolem nacistických represí. Po válce byla vesnice obnovena a dnes slouží jako památník na oběti holocaustu.
+</p></div>
+
+
+
+
+
+
+
+    <div class="item dal">      <div class="secimg">
+              <div class="slideshow" id="slideshow1">
+          <img  src="zbr.jpg" style="display: block;">
+          <img src="zbr2.jpg" style="display: none;">
+          <img src="zbr3.jpg" style="display: none;">
+        </div> </div>
+      <div class="sectitle"><h1>Zbrojírenství</h1> </div>
+      <div class="secbon">
+        <h2>Jakub Böhm</h2>
+                        <div class="box">
+          <button class="toggle-btn" data-target="popup35"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+    
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup36"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+   
+        </div>
+      </div>
+    </div>
+
+      <div class="popup" id="popup35">Share</div>
+       <div class="popup" id="popup36"><p>Zbrojírenství během druhé světové války bylo klíčové pro vojenský úspěch, kdy všechny zúčastněné strany vyráběly masivní množství zbraní, munice, tanků a letadel. Průmyslová výroba byla zaměřena na nové technologie, jako byly stíhačky a raketové systémy. Zbrojovky se staly cílem náletů, které měly narušit výrobu a oslabit protivníka, čímž rozhodovaly o vývoji války.
+</p></div>
+
+
+
+
+
+    <div class="item dal">       <div class="secimg">
+              <div class="slideshow" id="slideshow1">
+          <img  src="osn.jpeg" style="display: block;">
+          <img src="osn2.jpeg" style="display: none;">
+       
+        </div> </div>
+      <div class="sectitle"><h1>Vznik OSN</h1> </div>
+      <div class="secbon">
+        <h2>Yulia Dykaliuk</h2>
+                        <div class="box">
+          <button class="toggle-btn" data-target="popup37"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+    
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup38"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+      
+        </div>
+      </div>
+    </div>
+
+      <div class="popup" id="popup37">Share</div>
+    <div class="popup" id="popup38"><p>OSN byla založena v roce 1945 po druhé světové válce s cílem udržet mír a podporovat mezinárodní spolupráci. Jejím základem byla Atlantická charta a byla formálně ustanovena podpisem Charty OSN v San Francisku. Organizace zahrnuje instituce jako Radu bezpečnosti a Valné shromáždění a zaměřuje se na diplomacii, humanitární pomoc a rozvoj.
+</p></div>
+
+
+    <div class="item lid">      <div class="secimg">
+              <div class="slideshow" id="slideshow1">
+          <img  src="nev.jpg" style="display: block;">
+          <img src="nev2.jpg" style="display: none;">
+        
+        </div> </div>
+      <div class="sectitle"><h1>Neville Chamberlain</h1> </div>
+      <div class="secbon">
+        <h2>Václav Dufek</h2>
+                        <div class="box">
+          <button class="toggle-btn" data-target="popup39"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+      
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup40"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+      
+        </div>
+      </div>
+    </div>
+
+
+    <div class="popup" id="popup39">Share</div>
+    <div class="popup" id="popup40"><p>Neville Chamberlain byl britský premiér v letech 1937–1940, nejvíce známý pro svou politiku appeasementu vůči nacistickému Německu. Věřil, že ústupky Hitlerovi by mohly zabránit válce, a v roce 1938 podepsal Mnichovskou dohodu, která umožnila Německu anektovat Sudety. Tato politika se ukázala jako neúspěšná, když Německo o rok později napadlo Polsko. Chamberlain rezignoval po vypuknutí druhé světové války a byl nahrazen Winstonem Churchillm. Jeho pokus o zachování míru je dnes často kritizován jako přílišný ústupek.
+</p></div>
+
+
+
+
+    <div class="item op">      <div class="secimg">
+              <div class="slideshow" id="slideshow1">
+          <img  src="ita.jpeg" style="display: block;">
+          <img src="ita2.jpg" style="display: none;">
+          
+        </div> </div>
+      <div class="sectitle"><h1>Vylodění v Itálii</h1> </div>
+      <div class="secbon">
+        <h2>Jakub Formánek</h2>
+                        <div class="box">
+          <button class="toggle-btn" data-target="popup41"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup42"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+  
+        </div>
+      </div>
+    </div>
+
+          <div class="popup" id="popup41">Share</div>
+        <div class="popup" id="popup42"><p>Vylodění v Itálii, známé také jako operace Husky, začalo 9. července 1943, kdy Spojenci zahájili invazi na Sicílii. Cílem bylo otevřít nový front proti osovému Německu a Itálii. Po dobytí Sicílie následovalo vylodění na pevninskou Itálii v září 1943, konkrétně u Salerna, a postupné osvobozování jižní Itálie. Tento krok vedl k pádu italské vlády a svržení Mussoliniho. Boje byly těžké, ale Spojenci se nakonec dostali až k severním hranicím Itálie, čímž otevřeli cestu k invazi do Francie.
+</p></div>
+
+
+    <div class="item lid">      <div class="secimg">
+              <div class="slideshow" id="slideshow1">
+          <img  src="sta.jpg" style="display: block;">
+          <img src="sta2.jpg" style="display: none;">
+          
+        </div> </div>
+      <div class="sectitle"><h1>Josef Stalin</h1> </div>
+      <div class="secbon">
+        <h2>Martin Kocián</h2>
+                        <div class="box">
+          <button class="toggle-btn" data-target="popup43"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+  
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup44"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+   
+        </div>
+      </div>
+    </div>
+
+
+
+        <div class="popup" id="popup43">Share</div>
+       <div class="popup" id="popup44"><p>Josef Stalin byl sovětský vůdce, který vládl od 20. let až do své smrti v roce 1953. Po Leninově smrti se stal autokratickým vládcem, prosazoval tvrdou industrializaci, kolektivizaci a represe, které vedly k milionům obětí. Během druhé světové války vedl Sovětský svaz k vítězství nad Německem, ale za těžké ztráty. Po válce byl hlavní postavou studené války, konfliktu se Spojenými státy a jejich spojenci. Jeho vláda byla poznamenána masovými čistkami a totalitními praktikami.
+</p></div>
+
+
+
+    <div class="item dal">      <div class="secimg">
+              <div class="slideshow" id="slideshow1">
+          <img  src="var.jpg" style="display: block;">
+          <img src="var2.jpg" style="display: none;">
+          
+        </div> </div>
+      <div class="sectitle"><h1>Varšavské povstání</h1> </div>
+      <div class="secbon">
+        <h2>David Halačka</h2>
+                        <div class="box">
+          <button class="toggle-btn" data-target="popup45"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+   
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup46"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+
+        </div>
+      </div>
+    </div>
+
+
+
+       <div class="popup" id="popup45">Share</div>
+          <div class="popup" id="popup46"><p>Varšavské povstání vypuklo 1. srpna 1944, kdy polští povstalci, podporovaní civilisty, zahájili boj za osvobození Varšavy od německé okupace. Povstání, které trvalo 63 dní, bylo krvavě potlačeno a město téměř zničeno. Tisíce povstalců a civilistů byly zabity nebo deportovány do koncentračních táborů. Povstání se stalo symbolem polského odporu, i když jeho neúspěch měl tragické následky.
+</p></div>
+
+
+    <div class="item lid">      <div class="secimg">
+              <div class="slideshow" id="slideshow1">
+          <img  src="sch.jpg" style="display: block;">
+       
+        </div> </div>
+      <div class="sectitle"><h1>Oskar Schindler</h1> </div>
+      <div class="secbon">
+        <h2>Michal Forst</h2>
+                        <div class="box">
+          <button class="toggle-btn" data-target="popup47"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+   
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup48"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+   
+        </div>
+      </div>
+    </div>
+
+       <div class="popup" id="popup47">Share</div>
+       <div class="popup" id="popup48"><p>Oskar Schindler byl německý podnikatel, který během druhé světové války zachránil více než 1 000 židovských životů tím, že je zaměstnal ve svých továrnách a chránil před deportacemi. Původně motivovaný ziskem, se později stal oddaným ochráncem svých pracovníků. Po válce žil v chudobě, ale jeho hrdinský čin byl oceněn a jeho příběh se stal známým díky filmu *Schindlerův seznam*.
+</p></div>
+
+
+
+    <div class="item holo">      <div class="secimg">
+              <div class="slideshow" id="slideshow1">
+          <img  src="hol.jpg" style="display: block;">
+          <img src="hol2.jpg" style="display: none;">
+          <img src="hol3.jpg" style="display: none;">
+        </div> </div>
+      <div class="sectitle"><h1>Holokaust</h1> </div>
+      <div class="secbon">
+        <h2>Matěj Barborka</h2>
+                        <div class="box">
+          <button class="toggle-btn" data-target="popup49"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+ 
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup50"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+ 
+        </div>
+
+      </div>
+    </div>
+
+         <div class="popup" id="popup49">Share</div>
+         <div class="popup" id="popup50"><p>Holokaust byl systematický státem řízený pokus o vyhlazení evropských Židů a dalších menšin během druhé světové války. Nacisté pod vedením Adolfa Hitlera provedli masové vraždy, koncentrační tábory a vyhlazovací akce, které vedly k smrti přibližně 6 milionů Židů. Holokaust zahrnoval i pronásledování Romů, politických oponentů, homosexuálů a dalších skupin. Tento tragický proces je jedním z největších válečných zločinů v historii a dodnes slouží jako varování před nebezpečím nenávisti a totalitních režimů.
+</p></div>
+
+
+
+
+
+    <div class="item lid">      <div class="secimg">
+              <div class="slideshow" id="slideshow1">
+          <img  src="rud.jpg" style="display: block;">
+       
+        </div> </div>
+      <div class="sectitle"><h1>Rudolf Vrba</h1> </div>
+      <div class="secbon">
+        <h2>Jan Fiala</h2>
+                        <div class="box">
+          <button class="toggle-btn" data-target="popup51"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+       
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup52"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+       
+        </div>
+      </div>
+    </div>
+
+   <div class="popup" id="popup51">Share</div>
+   <div class="popup" id="popup52"><p>Rudolf Vrba byl slovenský Žid, který v roce 1944 utekl z Osvětimi a jako jeden z prvních popsal hrůzy holocaustu. Jeho svědectví o masových vraždách v táboře pomohlo zachránit mnoho životů. Po válce se stal historikem a aktivistou, který se zasazoval o památku obětí holocaustu.
+</p></div>
+
+
+
+
+    <div class="item lid">      <div class="secimg">
+              <div class="slideshow" id="slideshow1">
+          <img  src="vac.jpg" style="display: block;">
+
+        </div> </div>
+      <div class="sectitle"><h1>Václav Morávek</h1> </div>
+      <div class="secbon">
+        <h2>Do Dang Quang</h2>
+                        <div class="box">
+          <button class="toggle-btn" data-target="popup53"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+    
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup54"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+   
+        </div>
+      </div>
+    </div>
+
+      <div class="popup" id="popup53">Share</div>
+       <div class="popup" id="popup54"><p>Václav Morávek byl český odbojář, který vedl jednu z klíčových skupin proti nacistům během druhé světové války. Podílel se na sabotážích a likvidaci kolaborantů. Po jeho zatčení v roce 1942 byl popraven, ale jeho hrdinství a odpor proti okupaci zůstaly symbolem českého odboje.
+</p></div>
+
+
+
+    <div class="item lid">      <div class="secimg">
+              <div class="slideshow" id="slideshow1">
+          <img  src="ana.jpg" style="display: block;">
+          <img src="ana2.jpg" style="display: none;">
+     
+        </div> </div>
+      <div class="sectitle"><h1>Anna Franková</h1> </div>
+      <div class="secbon">
+        <h2>Vojtěch Budka</h2>
+                        <div class="box">
+          <button class="toggle-btn" data-target="popup55"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+    
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup56"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+         
+        </div>
+      </div>
+    </div>
+      
+      <div class="popup" id="popup55">Share</div>
+ <div class="popup" id="popup56"><p>Anna Franková byla židovská dívka, která se během druhé světové války ukrývala s rodinou v Amsterdamu před nacisty. V letech 1942–1944 psala deník, v němž popisovala svůj život v úkrytu, své myšlenky a obavy. Po zradě a deportaci do koncentračního tábora zemřela v roce 1945. Její deník, publikovaný po válce jako *Deník Anny Frankové*, se stal jedním z nejznámějších a nejdůležitějších svědectví o holocaustu, symbolizující naději, lidskost a tragédii.
+</p></div>
+
+
+
+
+
+
+    <div class="item op">      <div class="secimg">
+              <div class="slideshow" id="slideshow1">
+          <img  src="pea.avif" style="display: block;">
+          <img src="pea.jpg" style="display: none;">
+          <img src="pea.webp" style="display: none;">
+        </div> </div>
+      <div class="sectitle"><h1>Pearl Harbor</h1> </div>
+      <div class="secbon">
+        <h2>Martin Kříž</h2>
+                        <div class="box">
+          <button class="toggle-btn" data-target="popup57"> <img src="share-2-svgrepo-com (1).svg" alt="" srcset=""></button>
+    
+        </div>
+      
+        <div class="box">
+          <button class="toggle-btn" data-target="popup58"><img src="info-svgrepo-com.svg" alt="" srcset=""></button>
+      
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+
+      <div class="popup" id="popup57">Share</div>
+    <div class="popup" id="popup58"><p>Útok na Pearl Harbor se odehrál 7. prosince 1941, kdy japonské letectvo nečekaně zaútočilo na americkou námořní základnu na Havaji. Tento útok způsobil značné škody na amerických lodích a letadlech a přinesl tisíce mrtvých a zraněných. Útok vedl k tomu, že Spojené státy vstoupily do druhé světové války.</p></div>
+
+
+
+
+
+
+
+
+  <div class="blur-overlay"></div>
+
+<script src="gridscr.js">
+
+  </script>
+
+</body>
+</html>
